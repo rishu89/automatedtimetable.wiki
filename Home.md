@@ -10,4 +10,4 @@ The main objective of this project is to develop an efficient Timetable Generato
 ## Implementation Details
 The project is implemented using MVC framework - Django in this case. Build is done using continuous integration tool - jenkins and is deployed to AWS after all the builds are checked properly. 
 ## Test Documentation
-The unit test cases are written in django and are checked properly and in case of failures are handled efficiently. 
+The unit test cases were written in django and were checked properly and in case of failures were handled efficiently. The continuous integration build was successful. The penetration testing was carried out and some errors were reported and were handled and checked by regression testing. 
