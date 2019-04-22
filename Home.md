@@ -16,7 +16,7 @@ The unit test cases were written in django and were checked properly and in case
 ## Tools Used
 MVC Framework - Django
 
-Languages - Python, HTML, CSS, MYSQL
+Languages - Python, HTML, CSS, MYSQL, javascripts
 
 Penetration testing - Wapiti3
 
