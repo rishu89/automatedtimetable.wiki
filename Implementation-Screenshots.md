@@ -1,11 +1,15 @@
 # Implementation
-## 1. Student login
+## 1. Admin login
+![](https://github.com/rishu89/automatedtimetable/blob/master/Screenshot%20(28).png)
+## 2. Student login
 ![](https://github.com/rishu89/automatedtimetable/blob/master/Screenshot%20(3).png)
-## 2. Post login view
+## 3. Post login view
 ![](https://github.com/rishu89/automatedtimetable/blob/master/Screenshot%20(13).png)
-## 3. Student View of Timetable
+## 4. Student View of Timetable
 ![](https://github.com/rishu89/automatedtimetable/blob/master/Screenshot%20(15).png)
-## 4. Faculty login
+## 5. Faculty login
 ![](https://github.com/rishu89/automatedtimetable/blob/master/Screenshot%20(12).png)
-## 5. Faculty view of Timetable
+## 6. Faculty view of Timetable
 ![](https://github.com/rishu89/automatedtimetable/blob/master/Screenshot%20(14).png)
+## 7. Database
+![](https://github.com/rishu89/automatedtimetable/blob/master/Screenshot%20(27).png)
